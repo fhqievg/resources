@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#f5f6fa">
+    <meta name="description" content="My Modules - 模块展示与快捷导入">
+    <title>My Modules</title>
+    <link rel="stylesheet" href="css/style.css?v=10">
+</head>
+<body>
+    <div class="page-container">
+        <header class="header">
+            <div class="header-inner">
+                <a class="logo" href="./">
+                    <span class="logo-icon">M</span>
+                    <span class="logo-title"><strong>My Modules</strong><small>模块收藏 · 规则与脚本</small></span>
+                </a>
+                <div class="header-actions">
+                    <button id="editGitHubSettings" class="btn-secondary header-settings-button" type="button" hidden>GitHub 设置</button>
+                    <button id="themeButton" class="icon-button" type="button" aria-label="切换主题" title="当前：跟随系统">◐</button>
+                </div>
+            </div>
+        </header>
+
+        <section class="hero">
+            <div class="hero-content">
+                <span class="hero-label">PERSONAL MODULE COLLECTION</span>
+                <h1>模块，一目了然。</h1>
+                <p>整理常用规则与脚本，让每一次导入都更简单。</p>
+            </div>
+        </section>
+
+        <main class="main-content">
+            <section id="githubSettingsCard" class="settings-card">
+                <div class="section-heading">
+                    <div>
+                        <h2>GitHub 设置</h2>
+                        <p>配置模块资源所在的 GitHub 仓库。</p>
+                    </div>
+                </div>
+
+                <div class="settings-form">
+                    <div class="form-group">
+                        <label for="githubUser">GitHub 用户名</label>
+                        <input id="githubUser" type="text" placeholder="请输入 GitHub 用户名" autocomplete="off">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="githubRepo">仓库名称</label>
+                        <input id="githubRepo" type="text" placeholder="请输入仓库名称" autocomplete="off">
+                    </div>
+
+                    <button id="saveGitHubSettings" class="btn-primary save-button" type="button">保存设置</button>
+                </div>
+            </section>
+
+            <section class="stats-section">
+                <div class="stats-item">
+                    <span class="stats-number" id="totalCount">0</span>
+                    <span class="stats-label">全部模块</span>
+                </div>
+                <div class="stats-item">
+                    <span class="stats-number" id="resultCount">0</span>
+                    <span class="stats-label">当前显示</span>
+                </div>
+            </section>
+
+            <section class="modules-section">
+                <div class="section-heading">
+                    <div class="modules-heading-title">
+                        <h2 id="moduleListHeading">模块列表</h2>
+                        <p id="resultSummary">浏览所有模块</p>
+                    </div>
+                    <span class="filtered-module-count">共<b id="filteredModuleCount">0</b>个<span id="filteredModuleType">模块</span></span>
+                </div>
+
+                <div class="module-sticky-controls">
+                    <div class="search-box">
+                        <span class="search-icon">⌕</span>
+                        <input id="searchInput" type="search" placeholder="搜索模块名称、简介或作者..." autocomplete="off">
+                    </div>
+
+                    <div class="filter-section">
+                        <div id="categoryFilters" class="category-filters"></div>
+                    </div>
+
+                    <div class="platform-filter">
+                        <div id="platformFilter" class="platform-filter-buttons" role="group" aria-label="平台筛选"></div>
+                    </div>
+                </div>
+
+                <div id="resourceTypeFilters" class="resource-type-filters" hidden></div>
+
+                <nav id="breadcrumb" class="breadcrumb" aria-label="面包屑导航" hidden></nav>
+
+                <div id="moduleGrid" class="module-grid"></div>
+
+                <div id="emptyState" class="empty-state" hidden>
+                    <div class="empty-icon">⌕</div>
+                    <h3>没有找到相关模块</h3>
+                    <p>试试更换搜索内容或筛选条件。</p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>My Modules</p>
+            <span>模块展示与快捷导入</span>
+        </footer>
+    </div>
+
+    <div id="modalBackdrop" class="modal-backdrop" hidden>
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <div class="modal-header">
+                <div>
+                    <span id="modalCategory" class="modal-category">模块详情</span>
+                    <h2 id="modalTitle"></h2>
+                </div>
+                <button id="modalClose" class="modal-close" type="button" aria-label="关闭">×</button>
+            </div>
+
+            <div class="modal-body">
+                <p id="modalDescription" class="modal-description"></p>
+
+                <div class="modal-info">
+                    <div class="modal-info-item">
+                        <span>作者</span>
+                        <strong id="modalAuthor"></strong>
+                    </div>
+                    <div class="modal-info-item">
+                        <span>更新时间</span>
+                        <strong id="modalUpdated"></strong>
+                    </div>
+                </div>
+
+                <div class="modal-platform-section">
+                    <h3>选择客户端</h3>
+                    <div id="modalPlatforms" class="modal-platforms"></div>
+                </div>
+
+                <p id="modalHint" class="modal-hint"></p>
+            </div>
+
+            <div class="modal-footer">
+                <button id="modalCopy" class="btn-secondary" type="button">复制链接</button>
+                <button id="modalCancel" class="btn-secondary" type="button">关闭</button>
+                <button id="modalImport" class="btn-primary" type="button">立即导入</button>
+            </div>
+        </div>
+    </div>
+
+    <button id="backToTop" class="back-to-top" type="button" aria-label="回到顶部" title="回到顶部">↑</button>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="js/modules.js?v=17"></script>
+    <script src="js/app.js?v=18"></script>
+</body>
+</html>
