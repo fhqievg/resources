@@ -217,7 +217,7 @@ jobs:
 
             core.info(`Actions 清理完成：删除 ${deleted} 条，保留或跳过 ${skipped} 条`);
 
-      - name: Cleanup Git history older than 3 days
+      - name: Cleanup Git history and retain latest 5 commits
         shell: bash
         run: |
           set -euo pipefail
@@ -238,102 +238,91 @@ jobs:
           fi
 
           NEW_HEAD=$(python3 <<'PY'
-          import subprocess
+          import os
           import re
-          import time
+          import subprocess
 
-          def git(*args, input_data=None):
+          def git(*args, input_data=None, env=None):
               return subprocess.check_output(
                   ["git", *args],
-                  input=input_data
-              ).strip()
+                  input=input_data,
+                  env=env
+              )
 
-          def git_raw(*args):
-              return subprocess.check_output(["git", *args])
-
-          cutoff = int(time.time()) - 3 * 24 * 60 * 60
+          original_head = git("rev-parse", "HEAD").decode().strip()
 
           commits = git(
               "rev-list",
-              "--reverse",
-              "--topo-order",
-              "HEAD"
+              "--first-parent",
+              "-n",
+              "5",
+              original_head
           ).decode().splitlines()
 
-          rewritten = {}
+          if not commits:
+              raise RuntimeError("没有找到可保留的提交")
 
-          for commit in commits:
-              raw = git_raw("cat-file", "commit", commit)
+          rewritten_parent = None
+
+          for old_commit in reversed(commits):
+              raw = git("cat-file", "commit", old_commit)
               header, message = raw.split(b"\n\n", 1)
-              lines = header.split(b"\n")
 
-              committer = next(
-                  (line for line in lines if line.startswith(b"committer ")),
-                  None
+              tree_match = re.search(
+                  rb"^tree ([0-9a-f]{40,64})$",
+                  header,
+                  re.M
               )
 
-              if not committer:
-                  raise RuntimeError(f"无法读取提交时间：{commit}")
+              if not tree_match:
+                  raise RuntimeError(f"无法读取 tree：{old_commit}")
 
-              match = re.search(rb"> (\d+) [+-]\d{4}$", committer)
+              env = os.environ.copy()
 
-              if not match:
-                  raise RuntimeError(f"无法解析提交时间：{commit}")
+              for field, var in (
+                  (b"author", "GIT_AUTHOR"),
+                  (b"committer", "GIT_COMMITTER")
+              ):
+                  match = re.search(
+                      rb"^" + field + rb" (.*) <(.*)> (\d+ [+-]\d{4})$",
+                      header,
+                      re.M
+                  )
 
-              timestamp = int(match.group(1))
+                  if not match:
+                      raise RuntimeError(
+                          f"无法读取 {field.decode()} 信息：{old_commit}"
+                      )
 
-              if timestamp < cutoff:
-                  continue
+                  env[var + "_NAME"] = match.group(1).decode(
+                      "utf-8",
+                      "surrogateescape"
+                  )
 
-              new_lines = []
-              skip_signature = False
+                  env[var + "_EMAIL"] = match.group(2).decode(
+                      "utf-8",
+                      "surrogateescape"
+                  )
 
-              for line in lines:
-                  if line.startswith(b"gpgsig") or line.startswith(b"mergetag "):
-                      skip_signature = True
-                      continue
+                  env[var + "_DATE"] = match.group(3).decode()
 
-                  if skip_signature:
-                      if line.startswith(b" "):
-                          continue
-                      skip_signature = False
+              args = [
+                  "commit-tree",
+                  tree_match.group(1).decode()
+              ]
 
-                  if line.startswith(b"parent "):
-                      parent = line[7:].decode()
-
-                      if parent in rewritten:
-                          new_lines.append(
-                              b"parent " + rewritten[parent].encode()
-                          )
-
-                      continue
-
-                  new_lines.append(line)
+              if rewritten_parent:
+                  args += ["-p", rewritten_parent]
 
               new_commit = git(
-                  "hash-object",
-                  "-t",
-                  "commit",
-                  "-w",
-                  "--stdin",
-                  input_data=b"\n".join(new_lines) + b"\n\n" + message
-              ).decode()
+                  *args,
+                  input_data=message,
+                  env=env
+              ).decode().strip()
 
-              rewritten[commit] = new_commit
+              rewritten_parent = new_commit
 
-          if commits and commits[-1] in rewritten:
-              new_head = rewritten[commits[-1]]
-          else:
-              tree = git("rev-parse", "HEAD^{tree}").decode()
-
-              new_head = git(
-                  "commit-tree",
-                  tree,
-                  "-m",
-                  "History cleanup: retain current files"
-              ).decode()
-
-          print(new_head)
+          print(rewritten_parent)
           PY
           )
 
@@ -353,9 +342,17 @@ jobs:
             fi
           fi
 
+          RETAINED_COUNT=$(git rev-list --count "$NEW_HEAD")
+
+          if [ "$RETAINED_COUNT" -gt 5 ]; then
+            echo "::error::保留的提交数量超过 5 条"
+            exit 1
+          fi
+
           echo "文件内容校验通过"
           echo ".github 文件夹校验通过"
-          echo "历史重写完成，准备推送"
+          echo "保留提交数量：$RETAINED_COUNT"
+          echo "准备推送新的 Git 历史"
 
           git push \
             --force-with-lease=refs/heads/main:$EXPECTED_SHA \
