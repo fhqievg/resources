@@ -172,7 +172,7 @@ const modulesRewrite = [
         description: "去广告(iOS>=15)、去除首页shorts区块、字幕(默认单语简体中文)",
         author: "Maasea ZenmoFeiShi",
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/YouTube.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/youtube.png",
         resourceType: RESOURCE_TYPE.REWRITE,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/rewrites/youtube.snippet`
@@ -198,7 +198,7 @@ const modulesRewrite = [
         description: "导航就应该简单点",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/Telegram.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/amap.png",
         resourceType: RESOURCE_TYPE.REWRITE,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/rewrites/amap.snippet`
@@ -211,7 +211,7 @@ const modulesRewrite = [
         description: "轻享版优化",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/Weibo.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/sina.png",
         resourceType: RESOURCE_TYPE.REWRITE,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/rewrites/weibo.snippet`
@@ -224,7 +224,7 @@ const modulesRewrite = [
         description: "去广告及优化",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/Apeach.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/cainiao.png",
         resourceType: RESOURCE_TYPE.REWRITE,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/rewrites/caiNiao.snippet`
@@ -250,7 +250,7 @@ const modulesRewrite = [
         description: "干杯",
         author: "RuCu6",
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/bilibili_3.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/bilibili_5.png",
         resourceType: RESOURCE_TYPE.REWRITE,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/rewrites/bilibili.snippet`
@@ -263,7 +263,7 @@ const modulesRewrite = [
         description: "去gzh文章底部广告及商品推广、解除外链限制",
         author: "vipic/grocery Rucu6",
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/WeChat.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/wechat.png",
         resourceType: RESOURCE_TYPE.REWRITE,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/rewrites/wechat.snippet`
@@ -276,7 +276,7 @@ const modulesRewrite = [
         description: "网页去广告",
         author: "fmz200",
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/X.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/x.png",
         resourceType: RESOURCE_TYPE.REWRITE,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/rewrites/x.snippet`
@@ -289,7 +289,7 @@ const modulesRewrite = [
         description: "授权访问特定仓库",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-15",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/GitHub.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/github.png",
         resourceType: RESOURCE_TYPE.REWRITE,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/rewrites/auth.snippet`
