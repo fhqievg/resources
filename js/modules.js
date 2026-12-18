@@ -124,7 +124,7 @@ const modulesRewrite = [
         description: "基础及合集，导入其他重写时必须导入【去广告 - 基础】，否则会存在部分失效的情况",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-06",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/Advertising.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/Advertising.png",
         type: "group",
         resourceType: RESOURCE_TYPE.REWRITE,
         modules: [
@@ -134,7 +134,7 @@ const modulesRewrite = [
                 description: "基础",
                 author: GITHUB_PLACEHOLDER.USER,
                 updated: "2026-12-06",
-                icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/Advertising.png",
+                icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/Advertising.png",
                 links: {
                     [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/rewrites/removeAdBasic.snippet`
                 }
@@ -145,7 +145,7 @@ const modulesRewrite = [
                 description: "常用App合集",
                 author: GITHUB_PLACEHOLDER.USER,
                 updated: "2026-12-06",
-                icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/Advertising.png",
+                icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/Advertising.png",
                 links: {
                     [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/rewrites/removeAd.snippet`
                 }
@@ -159,7 +159,7 @@ const modulesRewrite = [
         description: "网页去广告",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/Advertising.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/Advertising.png",
         resourceType: RESOURCE_TYPE.REWRITE,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/rewrites/web.snippet`
@@ -172,7 +172,7 @@ const modulesRewrite = [
         description: "去广告(iOS>=15)、去除首页shorts区块、字幕(默认单语简体中文)",
         author: "Maasea ZenmoFeiShi",
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/youtube.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/youtube.png",
         resourceType: RESOURCE_TYPE.REWRITE,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/rewrites/youtube.snippet`
@@ -185,7 +185,7 @@ const modulesRewrite = [
         description: "App自动翻译、去推广",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/reddit.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/reddit.png",
         resourceType: RESOURCE_TYPE.REWRITE,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/rewrites/reddit.snippet`
@@ -198,7 +198,7 @@ const modulesRewrite = [
         description: "导航就应该简单点",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/amap.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/amap.png",
         resourceType: RESOURCE_TYPE.REWRITE,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/rewrites/amap.snippet`
@@ -211,7 +211,7 @@ const modulesRewrite = [
         description: "轻享版优化",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/sina.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/sina.png",
         resourceType: RESOURCE_TYPE.REWRITE,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/rewrites/weibo.snippet`
@@ -224,7 +224,7 @@ const modulesRewrite = [
         description: "去广告及优化",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/cainiao.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/cainiao.png",
         resourceType: RESOURCE_TYPE.REWRITE,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/rewrites/caiNiao.snippet`
@@ -237,7 +237,7 @@ const modulesRewrite = [
         description: "去广告及优化",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/bilibili_2.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/bilibili_2.png",
         resourceType: RESOURCE_TYPE.REWRITE,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/rewrites/simpleVideo.snippet`
@@ -250,7 +250,7 @@ const modulesRewrite = [
         description: "干杯",
         author: "RuCu6",
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/bilibili_5.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/bilibili_5.png",
         resourceType: RESOURCE_TYPE.REWRITE,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/rewrites/bilibili.snippet`
@@ -263,7 +263,7 @@ const modulesRewrite = [
         description: "去gzh文章底部广告及商品推广、解除外链限制",
         author: "vipic/grocery Rucu6",
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/wechat.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/wechat.png",
         resourceType: RESOURCE_TYPE.REWRITE,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/rewrites/wechat.snippet`
@@ -276,7 +276,7 @@ const modulesRewrite = [
         description: "网页去广告",
         author: "fmz200",
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/x.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/x.png",
         resourceType: RESOURCE_TYPE.REWRITE,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/rewrites/x.snippet`
@@ -289,7 +289,7 @@ const modulesRewrite = [
         description: "授权访问特定仓库",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-15",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/github.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/github.png",
         resourceType: RESOURCE_TYPE.REWRITE,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/rewrites/auth.snippet`
@@ -302,7 +302,7 @@ const modulesRewrite = [
         description: "拦截100(<=3.0.2，版本ID:847028887)、Nicegram(<=1.0.7)、xmind思维导图(解锁订阅到2030年)",
         author: "Maasea、id77/QuantumultX、I-am-R-E/Functional-Store-Hub、RuCu6、ZenmoFeiShi",
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/Unlock.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/Unlock.png",
         resourceType: RESOURCE_TYPE.REWRITE,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/rewrites/vipUnlock.snippet`
@@ -318,7 +318,7 @@ const modulesFilter = [
         description: "Telegram分流",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/Telegram_X.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/Telegram_X.png",
         resourceType: RESOURCE_TYPE.FILTER,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/list/telegram.list`
@@ -331,7 +331,7 @@ const modulesFilter = [
         description: "TikTok分流",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/TikTok_2.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/TikTok_2.png",
         resourceType: RESOURCE_TYPE.FILTER,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/list/tiktok.list`
@@ -344,7 +344,7 @@ const modulesFilter = [
         description: "Reddit分流",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/reddit.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/reddit.png",
         resourceType: RESOURCE_TYPE.FILTER,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/list/reddit.list`
@@ -357,7 +357,7 @@ const modulesFilter = [
         description: "ChatGPT分流",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/ChatGPT.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/ChatGPT.png",
         resourceType: RESOURCE_TYPE.FILTER,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/list/openAI.list`
@@ -370,7 +370,7 @@ const modulesFilter = [
         description: "Facebook、Instagram、Threads分流",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/Meta.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/Meta.png",
         resourceType: RESOURCE_TYPE.FILTER,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/list/meta.list`
@@ -383,7 +383,7 @@ const modulesFilter = [
         description: "Discord分流",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/Discord.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/Discord.png",
         resourceType: RESOURCE_TYPE.FILTER,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/list/discord.list`
@@ -396,7 +396,7 @@ const modulesFilter = [
         description: "Steam分流",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/Steam.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/Steam.png",
         resourceType: RESOURCE_TYPE.FILTER,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/list/steam.list`
@@ -409,7 +409,7 @@ const modulesFilter = [
         description: "澳门、香港、台湾以及一些直连分流",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/bilibili_3.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/bilibili_3.png",
         resourceType: RESOURCE_TYPE.FILTER,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/list/iptv.list`
@@ -422,7 +422,7 @@ const modulesFilter = [
         description: "国外影视域名及ip分流",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/Streaming!CN.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/Streaming!CN.png",
         resourceType: RESOURCE_TYPE.FILTER,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/list/overseasVideo.list`
@@ -435,7 +435,7 @@ const modulesFilter = [
         description: "emby分流",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/Emby.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/Emby.png",
         resourceType: RESOURCE_TYPE.FILTER,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/list/emby.list`
@@ -448,7 +448,7 @@ const modulesFilter = [
         description: "porn分流",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/Airport.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/Airport.png",
         resourceType: RESOURCE_TYPE.FILTER,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/list/pornVideo.list`
@@ -461,7 +461,7 @@ const modulesFilter = [
         description: "故障自动切换",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/Bypass.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/Bypass.png",
         resourceType: RESOURCE_TYPE.FILTER,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/list/domainFallBack.list`
@@ -474,7 +474,7 @@ const modulesFilter = [
         description: "一些国外网站",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/Area.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/Area.png",
         resourceType: RESOURCE_TYPE.FILTER,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/list/domainProxy.list`
@@ -487,7 +487,7 @@ const modulesFilter = [
         description: "三方影视域名及ip分流",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/bilibili_2.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/bilibili_2.png",
         resourceType: RESOURCE_TYPE.FILTER,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/list/simpleVideo.list`
@@ -500,7 +500,7 @@ const modulesFilter = [
         description: "直连域名及ip分流",
         author: GITHUB_PLACEHOLDER.USER,
         updated: "2026-12-13",
-        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/quanx/icons/list/Proxy.png",
+        icon: "https://raw.githubusercontent.com/fhqievg/rules/main/icons/sources/Proxy.png",
         resourceType: RESOURCE_TYPE.FILTER,
         links: {
             [PLATFORM.QX.name]: `https://raw.githubusercontent.com/${GITHUB_PLACEHOLDER.USER}/${GITHUB_PLACEHOLDER.REPO}/main/${PLATFORM.QX.name}/list/domainDirect.list`
